@@ -1,0 +1,72 @@
+{
+ "proof": "nachweise/epoche5-kontrolle-20261213T125349.json",
+ "log": "log/epoche5-kontrolle-20261213T125349.jsonl",
+ "ok": true,
+ "failures": [],
+ "failure_count": 0,
+ "notes": [],
+ "records": 8,
+ "merkle_root": "7d62c73b75842e2f28b65e0363c1f1990ee30ff81f551e1ef44773e8b349fa7b",
+ "status": "PROBELAUF – NICHT GEWERTET",
+ "chains": {
+  "nexus-xcoin-1": {
+   "blocks": 1,
+   "heights": [
+    32083,
+    32083
+   ],
+   "header_hash_ok": 1,
+   "signatures_valid": 1,
+   "gaps_over_60s": 0,
+   "validators": [
+    {
+     "validator": "B8551CB2CFA925BE0B022FE0FFCC9D633FB066E5",
+     "heights": 1,
+     "signed_valid": 1,
+     "sig_ratio": 1.0,
+     "time_coverage": 0.0,
+     "uptime": 0.0
+    }
+   ],
+   "rpc_check": {
+    "heights": 1,
+    "mismatch": 0
+   }
+  },
+  "nexus-qcoin-1": {
+   "blocks": 1,
+   "heights": [
+    32078,
+    32078
+   ],
+   "header_hash_ok": 1,
+   "signatures_valid": 1,
+   "gaps_over_60s": 0,
+   "validators": [
+    {
+     "validator": "B60238FC58AFCA807FEE47ED933835601892FBF4",
+     "heights": 1,
+     "signed_valid": 1,
+     "sig_ratio": 1.0,
+     "time_coverage": 0.0,
+     "uptime": 0.0
+    }
+   ],
+   "rpc_check": {
+    "heights": 1,
+    "mismatch": 0
+   }
+  }
+ },
+ "checker": {
+  "key_id": "ck1-9af5b4b4402f822d",
+  "fingerprint_sha256": "9af5b4b4402f822d33857fc11301edde00d16d2981a7f3a91b7ebf3a46dc3823",
+  "attestations": 40,
+  "attestations_ok": true,
+  "log": {
+   "mode": "jeder Datensatz signiert",
+   "records_signed_valid": 8
+  },
+  "proof": "signiert"
+ }
+}
