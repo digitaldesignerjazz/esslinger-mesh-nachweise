@@ -1,0 +1,214 @@
+{
+ "v": "esslinger-minerproof/1",
+ "status": "PROBELAUF – NICHT GEWERTET",
+ "counted": false,
+ "reason": "probelauf",
+ "run_id": "epoche5-kontrolle-20261215T022137",
+ "label": "probelauf_nicht_gewertet",
+ "previous_run": {
+  "run_id": "epoche5-kontrolle-20261214T190317",
+  "nachweis_file": "nachweise/epoche5-kontrolle-20261214T190317.json",
+  "nachweis_sha256": "098d3e044a6af8bd055a90b067a03cfe1ad18f7a28cf5d65ac8d2e5b5e2be2b5",
+  "log_last_hash": "2d697e20cc87489fe270051d11c5a5e35edb4480fc3dc14e7a17d3a2e9057000"
+ },
+ "period": {
+  "start": {
+   "nexus-xcoin-1": "2026-12-14T07:48:43.410907873Z",
+   "nexus-qcoin-1": "2026-12-14T17:03:19.043129281Z"
+  },
+  "end_block_times": {
+   "nexus-xcoin-1": "2026-12-14T17:55:59.988551849Z",
+   "nexus-qcoin-1": "2026-12-15T00:21:28.62253756Z"
+  },
+  "heights": {
+   "nexus-xcoin-1": [
+    32601,
+    32850
+   ],
+   "nexus-qcoin-1": [
+    32597,
+    32846
+   ]
+  }
+ },
+ "subject": {
+  "variant": "B-box (Probelauf)",
+  "node_id": "Box-Validatoren",
+  "validator_addresses": [
+   "B8551CB2CFA925BE0B022FE0FFCC9D633FB066E5",
+   "B60238FC58AFCA807FEE47ED933835601892FBF4"
+  ],
+  "independent_of_verifier": false,
+  "note": "Prüfer-Eigenwert: Die Box prüft ihre eigenen Validatoren."
+ },
+ "verifier": {
+  "pubkey": "26798aecdd25ca5fa0814e3719315c594e3390f57a774486366d31df7d47a85b",
+  "key_id": "ck1-9af5b4b4402f822d",
+  "fingerprint_sha256": "9af5b4b4402f822d33857fc11301edde00d16d2981a7f3a91b7ebf3a46dc3823",
+  "software_sha256": {
+   "mp_common.py": "0e8fd2e0e63eaf441b49b4c15a2c2c81e35bfbd31ff10f78557e452e5cffdcc0",
+   "collect_validator_uptime.py": "8c9ab3f856d650b6cf66606ebd66aba49f3386d441a6a35165571f8615802566",
+   "verify_epoch.py": "197da934d8009aea052bc29c1639d435466216cd2ba16b4a9db8b0c902cca353",
+   "checker_sig.py": "16b13999fdecc16b4eb6de1c72a730b44b7c28307f37fa596cc178f5f9dc32ff"
+  },
+  "note": "Phase 2: Log-Datensätze und diese Datei sind mit dem Prüferschlüssel signiert."
+ },
+ "measurements": {
+  "validator_uptime": [
+   {
+    "chain_id": "nexus-xcoin-1",
+    "heights": [
+     32601,
+     32850
+    ],
+    "blocks_checked": 250,
+    "contiguous": true,
+    "last_block_id_link_errors": 0,
+    "header_hash_ok": 250,
+    "signature_errors": 0,
+    "first_block_time": "2026-12-14T07:48:43.410907873Z",
+    "last_block_time": "2026-12-14T17:55:59.988551849Z",
+    "span_s": 36436.578,
+    "block_interval_s": {
+     "median": 5.01,
+     "max": 33275.632
+    },
+    "gaps_over_60s": 4,
+    "gap_seconds_total": 35201.508,
+    "gaps": [
+     {
+      "after_height": 32601,
+      "seconds": 33275.632,
+      "from": "2026-12-14T07:48:43.410907873Z",
+      "to": "2026-12-14T17:03:19.042730938Z"
+     },
+     {
+      "after_height": 32697,
+      "seconds": 433.178,
+      "from": "2026-12-14T17:11:21.252621499Z",
+      "to": "2026-12-14T17:18:34.430283654Z"
+     },
+     {
+      "after_height": 32791,
+      "seconds": 447.71,
+      "from": "2026-12-14T17:26:21.460756444Z",
+      "to": "2026-12-14T17:33:49.170913749Z"
+     },
+     {
+      "after_height": 32822,
+      "seconds": 1044.988,
+      "from": "2026-12-14T17:36:19.618661571Z",
+      "to": "2026-12-14T17:53:44.606587032Z"
+     }
+    ],
+    "validator_set_hashes": [
+     "3681E9F84B01D1C9CF4D787BABE8B9937A6D8EDB203A47F20C340FE10443C825"
+    ],
+    "validators": [
+     {
+      "validator": "B8551CB2CFA925BE0B022FE0FFCC9D633FB066E5",
+      "heights": 250,
+      "signed_valid": 250,
+      "sig_ratio": 1.0,
+      "time_coverage": 0.033896,
+      "uptime": 0.033896
+     }
+    ],
+    "collector_errors": [],
+    "collector_error_count": 0,
+    "collect_seconds": 5.2
+   },
+   {
+    "chain_id": "nexus-qcoin-1",
+    "heights": [
+     32597,
+     32846
+    ],
+    "blocks_checked": 250,
+    "contiguous": true,
+    "last_block_id_link_errors": 0,
+    "header_hash_ok": 250,
+    "signature_errors": 0,
+    "first_block_time": "2026-12-14T17:03:19.043129281Z",
+    "last_block_time": "2026-12-15T00:21:28.62253756Z",
+    "span_s": 26289.579,
+    "block_interval_s": {
+     "median": 5.01,
+     "max": 23128.653
+    },
+    "gaps_over_60s": 4,
+    "gap_seconds_total": 25054.665,
+    "gaps": [
+     {
+      "after_height": 32692,
+      "seconds": 433.421,
+      "from": "2026-12-14T17:11:21.009791559Z",
+      "to": "2026-12-14T17:18:34.431184423Z"
+     },
+     {
+      "after_height": 32786,
+      "seconds": 447.706,
+      "from": "2026-12-14T17:26:21.46074339Z",
+      "to": "2026-12-14T17:33:49.166792298Z"
+     },
+     {
+      "after_height": 32817,
+      "seconds": 1044.885,
+      "from": "2026-12-14T17:36:19.654269844Z",
+      "to": "2026-12-14T17:53:44.539460089Z"
+     },
+     {
+      "after_height": 32845,
+      "seconds": 23128.653,
+      "from": "2026-12-14T17:55:59.969927678Z",
+      "to": "2026-12-15T00:21:28.62253756Z"
+     }
+    ],
+    "validator_set_hashes": [
+     "7E4CD913EA28597E0409EE75C70358C822B69195914DB43CF9212AB27B2CADC2"
+    ],
+    "validators": [
+     {
+      "validator": "B60238FC58AFCA807FEE47ED933835601892FBF4",
+      "heights": 250,
+      "signed_valid": 250,
+      "sig_ratio": 1.0,
+      "time_coverage": 0.046974,
+      "uptime": 0.046974
+     }
+    ],
+    "collector_errors": [],
+    "collector_error_count": 0,
+    "collect_seconds": 5.2
+   }
+  ]
+ },
+ "result": {
+  "counted": false,
+  "reason": "probelauf",
+  "U": null,
+  "R": null,
+  "K": null,
+  "S": null,
+  "L_Q": null
+ },
+ "log": {
+  "file": "log/epoche5-kontrolle-20261215T022137.jsonl",
+  "sha256": "4306265b0d9b926677a9f13e9c9f78e0052dae62c4dfb5eef0cfde6289883880",
+  "records": 10,
+  "first_hash": "d22c3d736f31b57647ba068d7f4475bdf3c3396c8e780c1df2979a3b67e4f245",
+  "last_hash": "ad56ce91eb5d00ddb69c5710d112a5e768295b627aae7200809c474895a2bffc",
+  "merkle_root": "6f24162add79e205b515c36b909d2caaf8b9a0e337c66d3dd5c84fd7a4df94fc",
+  "merkle_over_records": 9
+ },
+ "anchors": [],
+ "signature": {
+  "over": "sha256(canon(nachweis ohne signature))",
+  "proof_hash": "63d9fff239a68b737214b5b1cc3b6b1b6ed6541b8f00638f7b429df31ddf292a",
+  "alg": "ed25519",
+  "key_id": "ck1-9af5b4b4402f822d",
+  "sig": "a6a8ff53c41b5243f3ac461a18a2f57f230b9139ce9c923b47753b1ad2c2935feb7900c003ebef45c6fbe58da35a4c03439ca770e688d49afc851fe067d2a60c"
+ },
+ "runtime_s": 10.4,
+ "rpc_requests": 504
+}
