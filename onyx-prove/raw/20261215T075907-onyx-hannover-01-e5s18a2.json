@@ -1,0 +1,30 @@
+{
+  "challenge": {
+    "v": "esslinger-minerproof/1",
+    "kind": "ping",
+    "challenge_id": "20261215T075907-onyx-hannover-01",
+    "nonce": "e6609291c34a80fcc7683e33dc4099b4e7155f2bc8394705f41f3293064497ba",
+    "chain_id": "nexus-qcoin-1",
+    "block_height": 33294,
+    "block_hash": "E2A61CA3FFEC868D7D938D39F93EC97CFE61EB12806EC75A123E54C98D2B49C1",
+    "checker_peer_id": "12D3KooWPb6TMymSBG6j3uNNXXqiiLYpHfxgmuaKZ325MLVLvpnf",
+    "subject_peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+    "issued_at": "2026-12-15T06:59:07.310442Z",
+    "deadline_s": 15
+  },
+  "checker_output": {
+    "authenticated_remote_peer_id": null,
+    "challenge_sent_utc": null,
+    "checker": "esslinger-minerproof-checker/0.1",
+    "checker_ephemeral_peer_id": "12D3KooWPb6TMymSBG6j3uNNXXqiiLYpHfxgmuaKZ325MLVLvpnf",
+    "error": "dial: Failed to negotiate transport protocol(s): [(/ip6/202:db7e:ec7b:937e:8e9b:44a:4870:ee29/tcp/4710: : Timeout has been reached)]",
+    "events": [],
+    "expected_peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+    "finished_utc": "2026-12-15T06:59:17.315702451Z",
+    "identify": null,
+    "peer_id_match": false,
+    "response": null,
+    "started_utc": "2026-12-15T06:59:07.314938435Z",
+    "target": "/ip6/202:db7e:ec7b:937e:8e9b:44a:4870:ee29/tcp/4710"
+  }
+}
