@@ -1,0 +1,156 @@
+{
+ "v": "esslinger-minerproof/1",
+ "status": "PROBELAUF – NICHT GEWERTET",
+ "counted": false,
+ "reason": "probelauf",
+ "run_id": "epoche6-kontrolle-20261215T171333",
+ "label": "probelauf_nicht_gewertet",
+ "previous_run": null,
+ "period": {
+  "start": "2026-12-15T17:13:22+01:00",
+  "end_block_times": {
+   "nexus-xcoin-1": "2026-12-15T16:13:19.303832888Z",
+   "nexus-qcoin-1": "2026-12-15T16:13:24.240877377Z"
+  },
+  "heights": {
+   "nexus-xcoin-1": [
+    33862,
+    33862
+   ],
+   "nexus-qcoin-1": [
+    33858,
+    33858
+   ]
+  }
+ },
+ "subject": {
+  "variant": "B-box (Probelauf)",
+  "node_id": "Box-Validatoren",
+  "validator_addresses": [
+   "B8551CB2CFA925BE0B022FE0FFCC9D633FB066E5",
+   "B60238FC58AFCA807FEE47ED933835601892FBF4"
+  ],
+  "independent_of_verifier": false,
+  "note": "Prüfer-Eigenwert: Die Box prüft ihre eigenen Validatoren."
+ },
+ "verifier": {
+  "pubkey": "26798aecdd25ca5fa0814e3719315c594e3390f57a774486366d31df7d47a85b",
+  "key_id": "ck1-9af5b4b4402f822d",
+  "fingerprint_sha256": "9af5b4b4402f822d33857fc11301edde00d16d2981a7f3a91b7ebf3a46dc3823",
+  "software_sha256": {
+   "mp_common.py": "0e8fd2e0e63eaf441b49b4c15a2c2c81e35bfbd31ff10f78557e452e5cffdcc0",
+   "collect_validator_uptime.py": "8c9ab3f856d650b6cf66606ebd66aba49f3386d441a6a35165571f8615802566",
+   "verify_epoch.py": "197da934d8009aea052bc29c1639d435466216cd2ba16b4a9db8b0c902cca353",
+   "checker_sig.py": "16b13999fdecc16b4eb6de1c72a730b44b7c28307f37fa596cc178f5f9dc32ff"
+  },
+  "note": "Phase 2: Log-Datensätze und diese Datei sind mit dem Prüferschlüssel signiert."
+ },
+ "measurements": {
+  "validator_uptime": [
+   {
+    "chain_id": "nexus-xcoin-1",
+    "heights": [
+     33862,
+     33862
+    ],
+    "blocks_checked": 1,
+    "contiguous": true,
+    "last_block_id_link_errors": 0,
+    "header_hash_ok": 1,
+    "signature_errors": 0,
+    "first_block_time": "2026-12-15T16:13:19.303832888Z",
+    "last_block_time": "2026-12-15T16:13:19.303832888Z",
+    "span_s": 0.0,
+    "block_interval_s": {
+     "median": null,
+     "max": null
+    },
+    "gaps_over_60s": 0,
+    "gap_seconds_total": 0,
+    "gaps": [],
+    "validator_set_hashes": [
+     "3681E9F84B01D1C9CF4D787BABE8B9937A6D8EDB203A47F20C340FE10443C825"
+    ],
+    "validators": [
+     {
+      "validator": "B8551CB2CFA925BE0B022FE0FFCC9D633FB066E5",
+      "heights": 1,
+      "signed_valid": 1,
+      "sig_ratio": 1.0,
+      "time_coverage": 0.0,
+      "uptime": 0.0
+     }
+    ],
+    "collector_errors": [],
+    "collector_error_count": 0,
+    "collect_seconds": 0.0
+   },
+   {
+    "chain_id": "nexus-qcoin-1",
+    "heights": [
+     33858,
+     33858
+    ],
+    "blocks_checked": 1,
+    "contiguous": true,
+    "last_block_id_link_errors": 0,
+    "header_hash_ok": 1,
+    "signature_errors": 0,
+    "first_block_time": "2026-12-15T16:13:24.240877377Z",
+    "last_block_time": "2026-12-15T16:13:24.240877377Z",
+    "span_s": 0.0,
+    "block_interval_s": {
+     "median": null,
+     "max": null
+    },
+    "gaps_over_60s": 0,
+    "gap_seconds_total": 0,
+    "gaps": [],
+    "validator_set_hashes": [
+     "7E4CD913EA28597E0409EE75C70358C822B69195914DB43CF9212AB27B2CADC2"
+    ],
+    "validators": [
+     {
+      "validator": "B60238FC58AFCA807FEE47ED933835601892FBF4",
+      "heights": 1,
+      "signed_valid": 1,
+      "sig_ratio": 1.0,
+      "time_coverage": 0.0,
+      "uptime": 0.0
+     }
+    ],
+    "collector_errors": [],
+    "collector_error_count": 0,
+    "collect_seconds": 0.0
+   }
+  ]
+ },
+ "result": {
+  "counted": false,
+  "reason": "probelauf",
+  "U": null,
+  "R": null,
+  "K": null,
+  "S": null,
+  "L_Q": null
+ },
+ "log": {
+  "file": "log/epoche6-kontrolle-20261215T171333.jsonl",
+  "sha256": "9e70df7dcbf6062013a50bea0521942fce45a76d43028c1d9d3cf248e565e6d7",
+  "records": 8,
+  "first_hash": "9ce0dca295c49b419752e53490bab4133f63895134b09f9a0815cca76320a73b",
+  "last_hash": "74d2711605309d280005dabb41f9fd67e1eafbcb9b04db6d1d7f9ea4b396b7dc",
+  "merkle_root": "3688ba9f3297b843a77f5ddfcc7062e7834a1d8e6091a7802c2b717d04872005",
+  "merkle_over_records": 7
+ },
+ "anchors": [],
+ "signature": {
+  "over": "sha256(canon(nachweis ohne signature))",
+  "proof_hash": "8f29d682b6d9ab069554414b1c7abfa1c2a43bfd0a4b0b1a21efecd1bdaa3fd4",
+  "alg": "ed25519",
+  "key_id": "ck1-9af5b4b4402f822d",
+  "sig": "a5e844743de9a8635c6cdc734e8945622442632f20c5304fe4ca801533be68d9667d5e9f4da093c98e800e6243b04b867616350233ddb6cc2c9f9b55eab8d80c"
+ },
+ "runtime_s": 0.7,
+ "rpc_requests": 36
+}
