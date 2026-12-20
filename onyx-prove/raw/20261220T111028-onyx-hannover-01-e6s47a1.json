@@ -1,0 +1,90 @@
+{
+  "challenge": {
+    "v": "esslinger-minerproof/1",
+    "kind": "ping",
+    "challenge_id": "20261220T111028-onyx-hannover-01",
+    "nonce": "183704917820a4347de5e1b73b874e024b2a9231b6d0109d8e5cdb8febad5f2b",
+    "chain_id": "nexus-qcoin-1",
+    "block_height": 73869,
+    "block_hash": "B0FF12FFFD9EBCACFB29FEBB017F522B11D60598A32B414A233C986A56E8FFE0",
+    "checker_peer_id": "12D3KooWQQuX4ZK5hDkqrj2HjKhGDDY5S7eLkizgKgyBUGd8yULs",
+    "subject_peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+    "issued_at": "2026-12-20T10:10:28.259124Z",
+    "deadline_s": 15
+  },
+  "checker_output": {
+    "authenticated_remote_addr": "/ip6/202:db7e:ec7b:937e:8e9b:44a:4870:ee29/tcp/4710",
+    "authenticated_remote_peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+    "challenge_rtt_ms": 249.833788,
+    "challenge_sent_utc": "2026-12-20T10:10:28.629111647Z",
+    "checker": "esslinger-minerproof-checker/0.1",
+    "checker_ephemeral_peer_id": "12D3KooWQQuX4ZK5hDkqrj2HjKhGDDY5S7eLkizgKgyBUGd8yULs",
+    "connect_ms": 349.684205,
+    "error": null,
+    "events": [
+      {
+        "ev": "connection_established",
+        "peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+        "t_ms": 355.09060999999997
+      },
+      {
+        "ev": "challenge_sent",
+        "t_ms": 355.09060999999997
+      },
+      {
+        "ev": "response",
+        "peer": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+        "t_ms": 604.9546059999999
+      }
+    ],
+    "expected_peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+    "finished_utc": "2026-12-20T10:10:28.878966937Z",
+    "identify": {
+      "agent_version": "rust-libp2p/0.45.0",
+      "peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+      "protocol_version": "/nexus/nxmesh/0.1.0",
+      "protocols": [
+        "/ipfs/ping/1.0.0",
+        "/ipfs/id/push/1.0.0",
+        "/esslinger/minerproof/1.0.0",
+        "/meshsub/1.1.0",
+        "/meshsub/1.0.0",
+        "/ipfs/id/1.0.0"
+      ],
+      "supports_minerproof": true
+    },
+    "peer_id_match": true,
+    "response": {
+      "ok": {
+        "body": {
+          "agent": "onyx-node/0.2.0-alpha.1+minerproof1",
+          "challenge": {
+            "block_hash": "B0FF12FFFD9EBCACFB29FEBB017F522B11D60598A32B414A233C986A56E8FFE0",
+            "block_height": 73869,
+            "chain_id": "nexus-qcoin-1",
+            "challenge_id": "20261220T111028-onyx-hannover-01",
+            "checker_peer_id": "12D3KooWQQuX4ZK5hDkqrj2HjKhGDDY5S7eLkizgKgyBUGd8yULs",
+            "deadline_s": 15,
+            "issued_at": "2026-12-20T10:10:28.259124Z",
+            "kind": "ping",
+            "nonce": "183704917820a4347de5e1b73b874e024b2a9231b6d0109d8e5cdb8febad5f2b",
+            "subject_peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+            "v": "esslinger-minerproof/1"
+          },
+          "challenge_hash": "c4dc547cd65b4c3d3611cd6de0bf1d0f605d0da4ac9540d85d727549b4bd0925",
+          "mode": "listen",
+          "node_id": "onyx-hannover-01",
+          "node_time": "2026-12-20T10:10:29.227513066Z",
+          "peer_id": "12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC",
+          "requester_peer_id": "12D3KooWQQuX4ZK5hDkqrj2HjKhGDDY5S7eLkizgKgyBUGd8yULs",
+          "v": "esslinger-minerproof/1"
+        },
+        "sig": "7251e1c4dc67106e378d3188540ea400ed72f7dbbfa3d033228aee5a969f9d65913311e58601df8789dfa8f19e5d7bda4402b95497628abd7bc89fa2b60fee04",
+        "sig_alg": "ed25519"
+      }
+    },
+    "response_received_utc": "2026-12-20T10:10:28.878954118Z",
+    "started_utc": "2026-12-20T10:10:28.273973660Z",
+    "target": "/ip6/202:db7e:ec7b:937e:8e9b:44a:4870:ee29/tcp/4710"
+  }
+}
