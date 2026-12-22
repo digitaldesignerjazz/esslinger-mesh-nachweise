@@ -1,0 +1,73 @@
+{
+ "proof": "/workspace/nexus-chain/messserver/nachweise/epoche6-kontrolle-20261222T061736.json",
+ "log": "/workspace/nexus-chain/messserver/log/epoche6-kontrolle-20261222T061736.jsonl",
+ "ok": true,
+ "failures": [],
+ "failure_count": 0,
+ "notes": [],
+ "records": 36,
+ "merkle_root": "3588f4c50087af3821ff3b6c626fc9815e31ad8cc08d8d717e3ff258a377bb7e",
+ "status": "PROBELAUF – NICHT GEWERTET",
+ "chains": {
+  "nexus-xcoin-1": {
+   "blocks": 2823,
+   "heights": [
+    86426,
+    89248
+   ],
+   "header_hash_ok": 2823,
+   "signatures_valid": 2823,
+   "gaps_over_60s": 76,
+   "validators": [
+    {
+     "validator": "B8551CB2CFA925BE0B022FE0FFCC9D633FB066E5",
+     "heights": 2823,
+     "signed_valid": 2823,
+     "sig_ratio": 1.0,
+     "time_coverage": 0.326027,
+     "uptime": 0.326027
+    }
+   ],
+   "rpc_check": {
+    "heights": 22,
+    "mismatch": 0
+   }
+  },
+  "nexus-qcoin-1": {
+   "blocks": 2802,
+   "heights": [
+    86447,
+    89248
+   ],
+   "header_hash_ok": 2802,
+   "signatures_valid": 2802,
+   "gaps_over_60s": 77,
+   "validators": [
+    {
+     "validator": "B60238FC58AFCA807FEE47ED933835601892FBF4",
+     "heights": 2802,
+     "signed_valid": 2802,
+     "sig_ratio": 1.0,
+     "time_coverage": 0.324754,
+     "uptime": 0.324754
+    }
+   ],
+   "rpc_check": {
+    "heights": 22,
+    "mismatch": 0
+   }
+  }
+ },
+ "checker": {
+  "key_id": "ck1-9af5b4b4402f822d",
+  "fingerprint_sha256": "9af5b4b4402f822d33857fc11301edde00d16d2981a7f3a91b7ebf3a46dc3823",
+  "attestations": 58,
+  "attestations_ok": true,
+  "log": {
+   "mode": "jeder Datensatz signiert",
+   "records_signed_valid": 36
+  },
+  "proof": "signiert",
+  "previous_run": "epoche6-kontrolle-20261221T181322"
+ }
+}
